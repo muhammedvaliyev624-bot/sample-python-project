@@ -1,0 +1,5 @@
+products = ["Laptop", "Phone", "Headphones"]
+prices_usd = [1500, 800, 200]
+
+for name, price in zip(products, prices_usd):
+    print(f"{name} - {price*1.7} AZN")
