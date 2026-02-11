@@ -1,0 +1,10 @@
+import csv
+data = [
+    ["Name", "Price"],
+    ["Laptop", 2550],
+    ["Phone", 1360]
+]
+with open("products.csv", "w", newline="") as file:
+    writer = csv.writer(file)
+    writer.writerows(data)
+print("CSV file created successfully.")
